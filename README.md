@@ -1,6 +1,6 @@
 # pre-commit-mirror-maker (non-monotonic support)
 
-pre-commit-mirror-maker does not support non-monotinic versioning, which is why [mirrors-prettier](https://github.com/pre-commit/mirrors-prettier) is archived, rather pointedly putting the issue on Prettier's side ("prettier made some changes that breaks plugins entirely").
+pre-commit-mirror-maker does not support non-monotonic versioning, which might be one reason [mirrors-prettier](https://github.com/pre-commit/mirrors-prettier) was archived, rather pointedly putting the issue on Prettier's side ("Prettier made some changes that break plugins entirely").
 
 However this change request is rejected in [#261](https://github.com/pre-commit/pre-commit-mirror-maker/pull/261).
 
