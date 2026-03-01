@@ -4,6 +4,11 @@ pre-commit-mirror-maker does not support non-monotonic versioning, which might b
 
 However this change request is rejected in [#261](https://github.com/pre-commit/pre-commit-mirror-maker/pull/261).
 
+There were a couple of attempts to request / add similar feature:
+
+- https://github.com/pre-commit/pre-commit-mirror-maker/pulls?q=mirrors-prettier
+- https://github.com/prettier/prettier/discussions/16227#discussioncomment-10343508
+
 The package may be used as follows:
 
 ```yml
